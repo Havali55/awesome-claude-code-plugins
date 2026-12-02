@@ -194,6 +194,7 @@ Install or disable them dynamically with the `/plugin` command — enabling you 
 - [x-twitter-scraper](./plugins/x-twitter-scraper)
 - [claude-ecom](./plugins/claude-ecom)
 - [XVARY Stock Research](https://github.com/xvary-research/claude-code-stock-analysis-skill) — Claude Code skill for public SEC EDGAR + market data: `/analyze`, `/score`, `/compare`. MIT.
+- [Borsa Zekâ](https://github.com/Havali55/borsa-zeka) — Borsa Istanbul (BIST) analyst: live market data over MCP (15 tools), 16 technical indicators, screener, strategy backtests, Turkish news, and a four-subagent investment committee (`/borsa:komite`). No API key. MIT.
 - [flex-claudecode](./plugins/flex-claudecode)
 - [ai-dev-jobs-search](./plugins/ai-dev-jobs-search)
 - [nhs-mcp-search](./plugins/nhs-mcp-search)
